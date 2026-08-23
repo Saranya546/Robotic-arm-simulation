@@ -1,0 +1,100 @@
+# 3-DOF Arduino Robotic Arm
+
+## Problem Statement
+
+Design and simulate a 3-DOF robotic arm using Arduino that can perform a basic pick-and-place operation by controlling multiple servo motors and a gripper.
+
+## Objective
+
+The main objectives of this project are:
+
+- Understand the basic concepts of robotics.
+- Control multiple servo motors using Arduino UNO.
+- Use potentiometers as user input devices.
+- Control different robotic-arm joints independently.
+- Implement a basic pick-and-place sequence.
+- Simulate the complete control system using Tinkercad.
+
+## Components Used
+
+- Arduino UNO
+- 3 Servo Motors
+- 3 Potentiometers
+- Push Button
+- Breadboard
+- Jumper Wires
+
+## Role of Components
+
+### Servo 1 - Base
+
+Controls the rotational movement of the robotic arm base.
+
+### Servo 2 - Elbow
+
+Controls the upward and downward movement of the arm.
+
+### Servo 3 - Gripper
+
+Controls the opening and closing of the gripper.
+
+### Potentiometers
+
+The potentiometers provide user input. Their analog values are read by the Arduino and mapped to servo angles.
+
+### Push Button
+
+The push button can be used to activate the automatic pick-and-place sequence.
+
+## System Architecture
+
+Potentiometers
+↓
+Arduino UNO
+↓
+Servo Motors
+↓
+Robotic Arm
+↓
+Pick and Place
+
+## Working Principle
+
+The potentiometers generate variable voltages based on their knob positions. Arduino reads these voltages using its analog input pins.
+
+The analog values are converted into servo angles. The corresponding servo motors then move the robotic-arm joints.
+
+In automatic mode, the Arduino executes a predefined sequence:
+
+1. Move to the object.
+2. Open the gripper.
+3. Lower the arm.
+4. Close the gripper.
+5. Lift the object.
+6. Rotate toward the destination.
+7. Lower the arm.
+8. Open the gripper.
+9. Return to the home position.
+
+## Tinkercad Simulation
+
+The complete circuit is simulated using Tinkercad.
+
+## Circuit
+
+![Tinkercad Circuit](circuit.png)
+
+## Future Improvements
+
+- Add ultrasonic sensors.
+- Add object detection.
+- Add feedback sensors.
+- Implement inverse kinematics.
+- Add automatic object sorting.
+- Build a physical prototype.
+
+## Tools Used
+
+- Arduino
+- Tinkercad Circuits
+- C/C++
